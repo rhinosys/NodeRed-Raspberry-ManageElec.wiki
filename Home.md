@@ -2,7 +2,8 @@ Welcome to the NodeRed-Raspberry-ManageElec wiki!
 
 
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
-node-red admin init 
+
+`node-red admin init` 
 
 `sudo chown root:root ~/.node-red/settings.js
 `
