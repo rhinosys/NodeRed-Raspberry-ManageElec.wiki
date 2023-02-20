@@ -20,3 +20,5 @@ https://civade.com/post/2020/12/13/Google-home-Node-Red-Raspberry-pi-%3A-un-int%
 `npm install node-red-node-email `
 
 `npm install node-red-dashboard `
+
+`npm install node-red-contrib-button-events`
