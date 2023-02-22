@@ -26,3 +26,5 @@ https://civade.com/post/2020/12/13/Google-home-Node-Red-Raspberry-pi-%3A-un-int%
 `npm install node-red-contrib-button-events`
 
 `npm install node-red-contrib-cron-plus`
+
+`npm install node-red-contrib-homekit-bridged`
